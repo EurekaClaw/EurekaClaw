@@ -468,7 +468,7 @@ EurekaClaw builds on ideas and inspiration from the broader AI-for-science commu
 
 ## Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=EurekaClaw/EurekaClaw&type=Date)](https://www.star-history.com/#EurekaClaw/EurekaClaw&Date)
+[![Star History Chart](https://star-history.dera.page/svg?repos=EurekaClaw/EurekaClaw&type=Date)](https://star-history.dera.page/#EurekaClaw/EurekaClaw&Date)
 
 
 ## Citation
