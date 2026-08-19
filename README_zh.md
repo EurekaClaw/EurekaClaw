@@ -467,7 +467,7 @@ EurekaClaw站在AI智能体开发和AI赋能的科学研究成果的肩膀上。
 
 ## 星标历史
 
-[![Star History Chart](https://api.star-history.com/svg?repos=EurekaClaw/EurekaClaw&type=Date)](https://www.star-history.com/#EurekaClaw/EurekaClaw&Date)
+[![Star History Chart](https://star-history.dera.page/svg?repos=EurekaClaw/EurekaClaw&type=Date)](https://star-history.dera.page/#EurekaClaw/EurekaClaw&Date)
 
 
 
